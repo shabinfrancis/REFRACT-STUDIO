@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+:root {
+  /* Surface Layer Tokens */
+  --surface-bg: #F7F5F0;
+  --surface-ink: #121212;
+  --surface-muted: #6E6B64;
+  --surface-border: rgba(18, 18, 18, 0.11);
+  --surface-grid: rgba(110, 107, 100, 0.11);
+
+  /* Experimental (Lens) Layer Tokens */
+  --lens-bg: #0A0618;
+  --lens-ink: #FFFFFF;
+  --lens-accent-1: #FF2E88;
+  --lens-accent-2: #C6FF00;
+  --lens-muted: rgba(255, 255, 255, 0.68);
+  --lens-grid: rgba(255, 46, 136, 0.14);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--surface-bg);
+    color: var(--surface-ink);
+    font-family: var(--font-mono);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow: hidden;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  ::selection {
+    background-color: var(--lens-accent-1);
+    color: var(--lens-ink);
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-experimental {
+  font-family: var(--font-display);
+}
+
+.font-telemetry {
+  font-family: var(--font-mono);
+}
+
+/* Subtle editorial grid background for Surface Layer */
+.bg-surface-grid {
+  background-image:
+    linear-gradient(to right, var(--surface-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--surface-grid) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Experimental Layer coordinate grid */
+.bg-lens-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 46, 136, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(198, 255, 0, 0.08) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Subtle dot matrix for optical depth inside Experimental Layer */
+.bg-lens-dots {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Accessible focus ring */
+.refract-focus:focus-visible {
+  outline: 2px solid var(--lens-accent-1);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse-subtle {
+    animation: none !important;
+  }
+}
