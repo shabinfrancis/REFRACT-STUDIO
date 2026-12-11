@@ -1,32 +1,23 @@
-# React + TypeScript + Vite
+# REFRACT® STUDIO — The Dual-Reality Optical Aperture
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An interactive, single-viewport creative agency hero section built with React, TypeScript, Tailwind CSS v4, and Framer Motion. Designed and engineered for Task 3 of a Web Developer Internship Assignment, **REFRACT® STUDIO** pairs a restrained luxury editorial monograph on the surface with an electric, architectural experimental layer directly underneath—revealed in real time through a spring-damped circular optical aperture.
 
-Currently, two official plugins are available:
+**Live Deployment:** [https://earnest-salamander-607a4d.netlify.app/](https://earnest-salamander-607a4d.netlify.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Table of Contents
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [Concept & Creative Direction](#concept--creative-direction)
+- [Key Features](#key-features)
+- [Visual Identity & Design Tokens](#visual-identity--design-tokens)
+- [Technology Stack](#technology-stack)
+- [Project Structure](#project-structure)
+- [Installation & Setup](#installation--setup)
+- [Development Server](#development-server)
+- [Production Build & Preview](#production-build--preview)
+- [Deployment Information](#deployment-information)
+- [AI-Assisted Development Acknowledgement](#ai-assisted-development-acknowledgement)
+- [Credits & Inspiration References](#credits--inspiration-references)
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+---
